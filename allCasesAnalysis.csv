@@ -8,7 +8,7 @@
 "Center for Urban History of East Central Europe","Ukraine","Research centre","Urban history","Small","Export","Low (export)","CSV","No","No","No","No","Yes (through pointers in the data and embedded text)","4322"
 "Czech Institutions","Czech Republic","Researcher survey","Survey","N/A","One-off","Very low","Excel","No","No","No","No","No","144"
 "DANS","The Netherlands","Research data service","Research data","Medium","OAI-PMH","Medium (OAI-PMH but not filtering)","XML","No","Dublin Core","Yes","No","Yes (through pointers in the data)","429"
-"Deutschen Nationalbibliothek","Germany","Library","State","Large","Webpage","Medium (export automatically generated from the webpage)","XML","No","MARC 21","Yes","No","No","346"
+"Deutsche Nationalbibliothek","Germany","Library","State","Large","Webpage","Medium (export automatically generated from the webpage)","XML","No","MARC 21","Yes","No","No","346"
 "FranceArchives","France","Aggregator","State","N/A","OAI-PMH","Medium (OAI-PMH but not filtering)","XML","Yes","N/A","Yes","Yes","N/A","1693"
 "Fritz Bauer Institut","Germany","Research centre","National Socialist mass crimes-Holocaust","Small","Export","Low (export)","XML","Yes (EAD_DDB)","N/A","No","No","No (only collection level provided)","40"
 "Jewish Public Library Archives Montreal","Canada","Library","Jewish Heritage","Small","Export","Low (export)","XML","Yes","N/A","Yes","No","No (only file level provided)","36"
